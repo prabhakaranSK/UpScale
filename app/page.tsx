@@ -32,7 +32,7 @@ export default function LandingPage() {
               educational institutions with evidence-based complaint management,
               dynamic escalation, and measurable accountability.
             </p>
-            <Button text="Get Started" onClick={() => setModalOpen(true)} />
+            <Button text="Get Started" variant="gradient" onClick={() => setModalOpen(true)} />
           </motion.div>
 
           {/* IMAGE */}

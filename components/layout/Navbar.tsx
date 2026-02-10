@@ -47,7 +47,8 @@ export default function Navbar() {
             Contact
           </Link>
 
-          <Button text="Login" />
+          <Button href="/auth/login" text="Login" />
+          <Button href="/auth/register" text="Register" />
         </div>
       </div>
     </nav>

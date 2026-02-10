@@ -1,4 +1,4 @@
-dynascal-frontend/
+web/
 │
 ├── app/
 │   ├── layout.tsx                 # Global layout
@@ -183,4 +183,3 @@ Reports Page (/reports)
 Error / Access Denied Page
 
 ============================================================================
-
